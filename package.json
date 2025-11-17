@@ -1,0 +1,17 @@
+{
+  "name": "bot-x",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node bot.js"
+  },
+  "author": "ivannofick",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chrome-launcher": "^1.2.1",
+    "fs": "^0.0.1-security",
+    "puppeteer-core": "^24.30.0"
+  }
+}
